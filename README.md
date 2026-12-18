@@ -1,4 +1,11 @@
-# tmux-integrated
+# tmux-integrated-win
+
+> Independent, modified fork (since December 2026) of
+> [pcassidy75/tmux-integrated](https://github.com/pcassidy75/tmux-integrated),
+> adding native Windows support via psmux. Licensed under GPL-3.0, like the original.
+>
+> Settings, command IDs and the terminal profile keep the `tmux-integrated` name,
+> so disable or uninstall the original extension before using this one.
 
 Seamless [tmux](https://github.com/tmux/tmux) integration for VS Code terminals.
 

@@ -1,14 +1,14 @@
 {
-  "name": "tmux-integrated",
-  "displayName": "tmux-integrated",
+  "name": "tmux-integrated-win",
+  "displayName": "tmux-integrated-win",
   "description": "Seamless tmux integration for VS Code terminals — persistent sessions, code-command support, and Copilot compatibility",
   "version": "0.5.1",
-  "publisher": "pcassidy75",
+  "publisher": "dimaru",
   "license": "GPL-3.0-only",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/pcassidy75/tmux-integrated"
+    "url": "https://github.com/DimaRU/tmux-integrated"
   },
   "engines": {
     "vscode": "^1.80.0"
